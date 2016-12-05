@@ -2,6 +2,8 @@
 
 This is the initial page for the Yocto BSP adaptations to the NXP Yocto BSP by Ka-Ro electronics GmbH. This repository and this wiki will describe the data therein and the changes made, as well as how to apply your own chnages to create your own GNU\Linux distribution.
 
+Please be aware that this page is a placeholder till we can fill in more.
+
 ## Yocto?
 
 Let us begin with what it is **not** ([link to quote][1]):
