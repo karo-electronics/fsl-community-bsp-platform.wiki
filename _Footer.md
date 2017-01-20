@@ -1,3 +1,2 @@
-**Ka-Ro electronics GmbH**<br>
-[Homepage](http://www.karo-electronics.de) | [Youtube](https://www.youtube.com/user/karoelectronics)<br>
+[[**Ka-Ro electronics GmbH**]](http://www.karo-electronics.de)<br>
 Contact support: <support@karo-electronics.de>
